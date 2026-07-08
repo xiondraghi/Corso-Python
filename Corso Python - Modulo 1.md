@@ -1,7 +1,7 @@
 
 # INDICE 📋
 
-> Click the clipboard emoji you find beside the section titles to return here :D
+> Click the clipboard emoji you find beside the section titles to return here :D || Only works if using Obsidian!
 
 ## Section 1
 
@@ -336,7 +336,7 @@ There is not just one single "Python" out there; there are actually several diff
 
 ---
 
-## || SECTION 3 # – Downloading and Installing Python || [[#INDICE 📋|📋]]
+## || SECTION 1.3  – Downloading and Installing Python || [[#INDICE 📋|📋]]
 
 ### 1.3.1 Begin your Python journey
 
@@ -350,9 +350,7 @@ If you are on a Linux machine, there is a very good chance Python is already ins
 To check if you already have it, just open up your terminal or console and **type the following command**:
 
 ```
-
 python3
-
 ```
 
 Hit *Enter* and wait. If you see a welcome message pop up that shows your Python version (for example, `Python 3.4.5`) followed by a `>>>` prompt, you are completely done and do not have to do anything else!. 
